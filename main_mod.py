@@ -12,8 +12,8 @@ print('Using device:', DEVICE)
 
 # ---------- User parameters --------- #
 learning_rate = 0.003
-model_load_path = "E:/AdvancedDL/Project2/Model/IR_v2_new/"
-model_save_path = "E:/AdvancedDL/Project2/Model/IR_v2_CutMix_Augmentation-515/"
+model_load_path = ""
+model_save_path = ""
 batch_size = 64
 lr_decay_factor = 0.60
 lr_decay_iter = 7000
@@ -31,7 +31,7 @@ mean = [0.40006977, 0.44971865, 0.4779939]
 std = [0.2785395, 0.26381946, 0.2719872]
 
 ## path
-path = 'E:/AdvancedDL/Project2/'
+path = ''
 
 # ---------- Load data --------------- #
 z_train = zipfile.ZipFile(path + 'train.zip', 'r')
@@ -120,4 +120,5 @@ for it in pbar:
 print('Training Finished.')
 print('Best Model')
 model_ckpt = sorted(model_ckpt, key = lambda x: x[1], reverse = True)
+
 print(model_ckpt[0])
